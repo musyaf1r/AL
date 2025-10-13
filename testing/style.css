@@ -1,10 +1,58 @@
-.basic :hover{
-    background-color: gray;
+body{
+background-color: antiquewhite;
 }
-.basic{
+.home{
     text-align: center;
+    font-size: 40px;
+    padding: 20px;
+    
+   background-color: rgb(249, 203, 143);
+    
 }
-.select {
+.bahan{
+    text-align: top;
     text-align: center;
+    margin-right:60% ;
+    margin-top: 122;
+background-color: rgb(221, 163, 87)
 }
-.
+.resep{
+    text-align: top;
+    text-align: center;
+    margin-right:0% ;
+    margin-top: -47px;
+background-color: rgb(221, 163, 87)
+}
+.alat{
+    text-align: top;
+    text-align: center;
+    margin-left: 60% ;
+    margin-top: -47px;
+background-color: rgb(221, 163, 87)
+}
+.bh{
+    font-size: 154%;
+    padding-bottom: 12%;
+    background-color: rgb(255, 255, 255);
+}
+.al{
+    font-size: 154%;
+    margin-top: -460px;
+    margin-left: 67%;
+}
+
+.car{
+       text-align: top;
+text-align: center;
+margin-top: 10%;
+background-color: rgb(221, 163, 87)
+}
+.cr{
+    position: absolute;
+    padding-left: 23%;
+    background-color: rgb(255, 255, 255);
+    font-size: 120%;
+}
+.f{
+    width: 45px;
+}
