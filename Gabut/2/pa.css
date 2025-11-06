@@ -282,7 +282,7 @@ body {
 }
 /* --- GANYU HERO SECTION STYLES --- */
 
-.ganyu-hero-section {
+.furina-hero-section {
     width: 100%;
     /* Gunakan tinggi tetap atau min-height agar tidak collapse */
     min-height: 800px; 
@@ -296,7 +296,7 @@ body {
     padding: 20px 0; /* Sedikit padding atas bawah */
 }
 
-.ganyu-container {
+.furina-container {
     width: 100%;
     max-width: 1400px; /* Batasi lebar container utama */
     height: 700px; /* Tinggi spesifik untuk area konten utama */
@@ -307,9 +307,8 @@ body {
     background-position: center 20px; /* Posisikan Ganyu agar sedikit turun dari atas */
     background-repeat: no-repeat;
 }
-
 /* Teks "Ganyu" di atas */
-.ganyu-title-top {
+.furina-title-top {
     position: absolute;
     top: 5%; /* Posisikan sedikit dari atas */
     left: 50%;
@@ -326,7 +325,7 @@ body {
 
 
 /* Teks besar "Twilight Blossom" */
-.ganyu-text-overlay {
+.furina-text-overlay {
     position: absolute;
     top: 50%;
     left: 10%; /* Posisi kiri */
@@ -337,13 +336,12 @@ body {
     z-index: 2; /* Agar di atas gambar latar belakang */
 }
 
-.ganyu-twilight {
+.furina-twilight {
     display: block;
     font-size: 10vw; /* Ukuran teks sangat besar */
     font-weight: 700;
 }
-
-.ganyu-blossom {
+.furina-blossom {
     display: block;
     font-size: 10vw; /* Ukuran teks sangat besar */
     font-weight: 700;
@@ -355,13 +353,25 @@ body {
     margin-top: 3%;
     margin-left: -4%;
 }
-.ganyu-character-main{
+.furina-character-main{
     margin-left: 65%;
 }
 .l{
+    
     margin-top: -54px;
 margin-left: 4px;
 }
+.l :hover{
+    color: #4a4a4a;
+    transition: color 0.4s ease-in-out;
+}
 .wibu.co{
     margin-right: 12%;
+}
+.l2{
+    opacity: 0.6;
+    margin-left:56% ;
+    height: 0;
+    z-index: -6;
+    zoom: 2;
 }
