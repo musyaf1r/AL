@@ -1,0 +1,180 @@
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif; /* Use a specific font like 'Zen Maru Gothic' for authenticity */
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow: hidden; /* To keep elements within bounds */
+}
+
+/* --- Container and Diagonal Split --- */
+.container {
+    position: relative;
+    width: 1200px; /* Adjust as needed */
+    height: 700px;  /* Adjust as needed */
+    background-color: white;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+}
+
+.background-split {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* Creates the diagonal red background */
+    background: linear-gradient(135deg, white 0%, white 40%, #D92525 40.1%, #D92525 100%);
+    /* Adjust percentages for the desired diagonal position */
+    z-index: 1;
+}
+
+/* --- Character Area --- */
+.character-area {
+    position: absolute;
+    right: 0;
+    top: 0;
+    height: 100%;
+    width: 60%; /* Occupies the right side */
+    z-index: 3;
+    /* You'd use a background image for the exact character positioning */
+}
+
+.character-img {
+    /* Style for the actual character image */
+    position: absolute;
+    bottom: 0;
+    right: 10%;
+    max-height: 100%;
+    width: auto;
+    object-fit: contain;
+}
+
+.character-name {
+    position: absolute;
+    top: 100px;
+    right: 20px;
+    font-size: 50px;
+    font-weight: bold;
+    color: rgba(255, 255, 255, 0.6); /* Translucent white/grey */
+    transform: rotate(90deg);
+    transform-origin: top right;
+    letter-spacing: 5px;
+}
+
+/* --- Left Content --- */
+.content-left {
+    position: absolute;
+    top: 50px;
+    left: 50px;
+    width: 35%;
+    z-index: 5;
+    color: #333;
+}
+
+.title {
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    font-size: 18px;
+    font-weight: lighter;
+    margin-bottom: 30px;
+}
+
+.stats-list {
+    margin-top: 50px;
+    line-height: 2.5;
+}
+
+.stat-item {
+    font-size: 16px;
+    /* You would add complex ::before/::after selectors for the crosses and lines */
+}
+
+.mini-gallery {
+    display: flex;
+    gap: 10px;
+    margin-top: 30px;
+}
+
+.mini-thumb {
+    width: 60px;
+    height: 60px;
+    background-color: #ddd;
+    border: 1px solid #aaa;
+}
+
+
+/* --- Right Content (Red Section Overlays) --- */
+.content-right {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 65%;
+    height: 100%;
+    z-index: 5;
+    color: white; /* Text on red background is white */
+}
+
+.description-box {
+    position: absolute;
+    top: 50px;
+    right: 50px;
+    width: 300px;
+    /* Styling for the description text block on the right */
+}
+
+.right-menu {
+    position: absolute;
+    bottom: 150px;
+    right: 50px;
+    display: flex;
+    flex-direction: column;
+    text-align: right;
+    line-height: 2;
+    border-bottom: 2px solid white;
+}
+
+.menu-item {
+    font-size: 18px;
+    font-weight: bold;
+    opacity: 0.5;
+    cursor: pointer;
+}
+
+.menu-item.active {
+    opacity: 1;
+    color: #F0A0A0; /* Lighter red accent */
+}
+
+.qr-code-area {
+    position: absolute;
+    bottom: 50px;
+    right: 50px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.qr-placeholder {
+    width: 60px;
+    height: 60px;
+    background-color: white;
+    color: #D92525;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+/* --- More complex elements (like the cross patterns, circles, and specific lines) would require more advanced CSS (like pseudo-elements ::before and ::after) or using SVG/image assets. --- */

@@ -1,0 +1,111 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "UKL3B",
+            "request": "launch",
+            "mainClass": "UKL3B",
+            "projectName": "project_2fbc7a54"
+        },
+        {
+            "type": "java",
+            "name": "UKL2B",
+            "request": "launch",
+            "mainClass": "UKL2B",
+            "projectName": "project_2fbc7a54"
+        },
+        {
+            "type": "java",
+            "name": "UKL2A",
+            "request": "launch",
+            "mainClass": "UKL2A",
+            "projectName": "project_2fbc7a54"
+        },
+        {
+            "type": "java",
+            "name": "UKL1B",
+            "request": "launch",
+            "mainClass": "UKL1B",
+            "projectName": "project_2fbc7a54"
+        },
+        {
+            "type": "java",
+            "name": "UKL3A",
+            "request": "launch",
+            "mainClass": "UKL3A",
+            "projectName": "project_2fbc7a54"
+        },
+        {
+            "type": "java",
+            "name": "UKL1A",
+            "request": "launch",
+            "mainClass": "UKL1A",
+            "projectName": "project_2fbc7a54"
+        },
+        {
+            "type": "java",
+            "name": "tes1",
+            "request": "launch",
+            "mainClass": "tes1",
+            "projectName": "project_2fbc7a54"
+        },
+        {
+            "type": "java",
+            "name": "UKL",
+            "request": "launch",
+            "mainClass": "UKL",
+            "projectName": "project_2fbc7a54"
+        },
+        {
+            "type": "java",
+            "name": "tes",
+            "request": "launch",
+            "mainClass": "tes",
+            "projectName": "project_2fbc7a54"
+        },
+        {
+            "type": "java",
+            "name": "file",
+            "request": "launch",
+            "mainClass": "file",
+            "projectName": "project_2fbc7a54"
+        },
+        {
+            "type": "java",
+            "name": "file",
+            "request": "launch",
+            "mainClass": "file",
+            "projectName": "project_58fc1fe7"
+        },
+        {
+            "type": "java",
+            "name": "File",
+            "request": "launch",
+            "mainClass": "File",
+            "projectName": "project_58fc1fe7"
+        },
+        {
+            "name": "Attach by Process ID",
+            "processId": "${command:PickProcess}",
+            "request": "attach",
+            "skipFiles": [
+                "<node_internals>/**"
+            ],
+            "type": "node"
+        },
+        {
+            "name": "Launch Chrome",
+            "request": "launch",
+            "type": "chrome",
+            "url": "http://localhost:8080",
+            "webRoot": "${workspaceFolder}"
+        },
+        {
+            "name": "Launch Chrome",
+            "request": "launch",
+            "type": "chrome",
+            "url": "http://localhost:8080",
+            "webRoot": "${workspaceFolder}"
+        }
+    ]
+}
